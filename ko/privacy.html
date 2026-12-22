@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개인정보처리방침 · Shortscat Planner</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Shortscat Planner</a>
+      <nav class="site" aria-label="사이트">
+        <a href="index.html">홈</a>
+        <a href="privacy.html" aria-current="page">개인정보처리방침</a>
+        <a href="terms.html">이용약관</a>
+        <a href="../privacy.html" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>개인정보처리방침</h1>
+      <p class="meta">시행일: 2026년 12월 22일 · 최종 수정일: 2026년 12월 22일 · 영어판이 기준이며, 이 페이지는 번역본입니다.</p>
+
+      <p>이 방침은 Shortscat Planner("도구")가 어떤 정보에 접근하고, 무엇을 수집·저장·사용·공유하는지, 그리고 삭제는 어떻게 요청하는지를 설명합니다. 도구는 대한민국의 개인 창작자("저")가 운영합니다. 저는 도구의 유일한 사용자이며, 도구를 쓰기 전에 이 방침에 동의했습니다. 새로운 데이터나 목적이 생겨 방침이 바뀌면, 도구가 그 방식으로 데이터를 쓰기 전에 이곳을 먼저 고치고 새 판에 다시 동의합니다.</p>
+
+      <div class="note"><strong>현재 상태:</strong> 도구는 개발 중이며 아직 YouTube 데이터를 수집한 적이 없습니다. 이 방침은 도구가 데이터를 다룰 방식이며, 첫 실행부터 적용됩니다.</div>
+
+      <h2 id="youtube">1. YouTube API 서비스</h2>
+      <p>Shortscat Planner는 <strong>YouTube API 서비스</strong>(YouTube Data API v3)를 사용합니다. 도구를 사용하면 <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube 서비스 약관</a>에 동의하는 것입니다. Google의 데이터 처리는 <a href="http://www.google.com/policies/privacy" rel="noopener">Google 개인정보처리방침</a>(http://www.google.com/policies/privacy)에 있습니다.</p>
+
+      <h2 id="collected">2. 도구가 접근하고 저장하는 정보</h2>
+      <h3>2.1 공개 YouTube 데이터(API 데이터)</h3>
+      <p>도구는 API 키만으로 YouTube Data API를 호출합니다. 구글 로그인(OAuth)을 쓰지 않으므로 누구의 비공개 YouTube 데이터에도 접근할 수 없습니다. 쓰는 메서드는 <code>search.list</code>, <code>videos.list</code>, <code>channels.list</code>, <code>playlistItems.list</code>입니다. 공개 영상과 채널에서 저장하는 것은 다음과 같습니다.</p>
+      <ul>
+        <li>영상 ID, 채널 ID, 게시 시각</li>
+        <li>영상 제목, 영상 설명, 채널 이름</li>
+        <li>공개 통계: 조회수, 좋아요 수, 댓글 수</li>
+        <li>채널의 공개 업로드 목록(영상 ID)</li>
+        <li>각 값을 관측한 시각과 그 값을 돌려준 요청</li>
+      </ul>
+      <p>댓글 본문, 구독자 목록, 시청자 정보, 영상·소리(시청각 콘텐츠), 썸네일 이미지는 수집하지 <strong>않습니다</strong>.</p>
+
+      <h3>2.2 사람에 관한 정보</h3>
+      <p>채널 이름과 영상 제목으로 그것을 올린 창작자를 알아볼 수 있습니다. 도구는 카드가 어떤 공개 영상을 가리키는지 운영자에게 보여 주는 데에만 이것을 씁니다. 창작자나 시청자의 프로필을 만들지 않고, 나이·인종·종교·정치 성향·성적 지향·건강 등 민감한 속성을 추정하지 않습니다.</p>
+
+      <h3>2.3 저의 기획 메모</h3>
+      <p>도구는 저의 기획 결정(예: "첫 장면을 바꾼다")과 그 결정이 나온 카드를 저장합니다. 이것은 YouTube 데이터가 아니라 제 메모입니다.</p>
+
+      <h3>2.4 이 웹사이트 방문자</h3>
+      <p>이 웹사이트는 정적 페이지입니다. 쿠키, 분석·추적 도구, 입력 양식, 광고가 없습니다. 호스팅 업체(GitHub Pages)는 서버 로그에 IP 주소 같은 기술적 요청 정보를 남길 수 있으며, 이는 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub 개인정보처리방침</a>을 따릅니다.</p>
+
+      <h2 id="use">3. 정보를 쓰는 곳</h2>
+      <ul>
+        <li>공개 조회수 기준(20만, 50만, 100만 회)으로 최근 공개된 Shorts를 하루 한두 편 고릅니다.</li>
+        <li>그 영상을 제목, YouTube 링크, 관측 시각을 붙인 조회수, "Source: YouTube" 표시와 함께 카드로 저에게 보여 줍니다.</li>
+        <li>제 영상에서 무엇을 바꿀지 정하는 데 씁니다.</li>
+      </ul>
+      <p>광고, 사람에 대한 프로필 작성, YouTube 플랫폼 전체의 이용·사업에 관한 통계에는 쓰지 않습니다.</p>
+
+      <h2 id="derived">4. 도구가 직접 만드는 표시(파생 지표)</h2>
+      <p>도구는 YouTube의 데이터나 분류를 다른 값으로 바꾸거나 이름을 바꾸지 않습니다. 지금은 YouTube 데이터로 점수나 태그를 만들어 저장하지 않습니다. YouTube가 <a href="https://developers.google.com/youtube/terms/derived-metrics-policy" rel="noopener">파생 지표·데이터 보관 추가 정책</a>에 따른 신청을 승인하면, 조회수 구간과 구간 변화, 내용 설명 태그 같은 자체 표시를 만들 수 있습니다. 이런 표시에는 모두 <strong>"Shortscat label - not from YouTube"</strong>가 붙습니다.</p>
+
+      <h2 id="storage">5. 저장 위치와 보관 기간</h2>
+      <p>모든 데이터는 제 컴퓨터의 로컬 데이터베이스에 저장합니다. 도구는 데이터를 클라우드 저장소에 올리지 않습니다. 보관 기간은 아래 표와 같습니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>데이터</th><th>지금</th><th>YouTube가 파생 지표 정책을 승인한 경우에만</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>제목, 설명, 채널 이름</td><td>30일 안에 새로 받거나 삭제</td><td>그대로 30일 안에 새로 받거나 삭제</td></tr>
+            <tr><td>공개 통계(조회수, 좋아요 수, 댓글 수)</td><td>30일 안에 새로 받거나 삭제</td><td>최대 36개월</td></tr>
+            <tr><td>YouTube 데이터로 도구가 만든 표시</td><td>만들지 않음</td><td>최대 36개월</td></tr>
+            <tr><td>영상·채널 ID</td><td>30일 안에 다시 확인하거나 삭제</td><td>위 통계를 두는 동안만 두고, 30일마다 다시 확인</td></tr>
+            <tr><td>제 비공개 채널 카드의 YouTube 항목</td><td>새로 받지 않으면 30일 뒤 카드에서 지움</td><td>그대로</td></tr>
+            <tr><td>저의 기획 메모</td><td>제가 지울 때까지</td><td>그대로</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>영상이나 채널이 삭제되거나 비공개로 바뀌면 그에 관해 저장한 데이터를 모두 지웁니다. 삭제 요청을 받으면 그 창작자에 관한 데이터를 7일 안에 지웁니다(8절).</p>
+
+      <h2 id="sharing">6. 공유와 외부 처리</h2>
+      <p>저는 YouTube 데이터를 팔거나 빌려주거나 사용권을 주거나 다른 사람에게 제공하지 않습니다. 도구는 제3자가 콘텐츠나 광고를 싣게 하지 않습니다. 관련된 외부 서비스는 다음뿐입니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>서비스</th><th>이유</th><th>받는 YouTube 데이터</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Discord(저만 보는 비공개 채널)</td><td>매일 카드를 저에게 전달</td><td>3절의 카드 항목만. 새로 받지 않으면 30일 뒤 지움</td></tr>
+            <tr><td>TypeSafe(Jev 텍스트 모델)</td><td>글이 어떤 약속을 하는지 분류</td><td><strong>지금은 없음.</strong> 아래 참고</td></tr>
+            <tr><td>Anthropic(Claude API)</td><td>첫 답이 불확실할 때 두 번째 의견</td><td><strong>지금은 없음.</strong> 아래 참고</td></tr>
+            <tr><td>Google(Gemini API)</td><td>도구의 새 판이 더 나은지 조회수를 가린 채 비교</td><td><strong>없음</strong></td></tr>
+            <tr><td>GitHub Pages</td><td>이 웹사이트 호스팅</td><td>없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>외부 AI 처리.</strong> 전송이 따로 허가되기 전에는 어떤 YouTube API 데이터도 제3자 모델에 보내지 않습니다. 지금은 보내지 않습니다. 지금 이 모델들이 받는 것은 제 대본처럼 제가 직접 쓴 글뿐입니다. YouTube 데이터 전송은 YouTube가 심사로 허락할 때에만 시작합니다. 그때도 저를 대신해 일하는 TypeSafe와, 필요할 때 Anthropic에만 보냅니다. 요청마다 공개 제목이나 설명의 짧은 발췌만 보내며 URL, 영상·채널 ID, 채널 이름, 통계는 빼고 보냅니다. 결과는 제 자체 표시로 저장합니다(4절). 이 방식이 바뀌면 이 방침을 먼저 고칩니다.</p>
+      <p>법이 요구하면 정보를 제공할 수 있습니다.</p>
+
+      <h2 id="cookies">7. 쿠키와 기기 저장</h2>
+      <p>이 웹사이트와 도구는 누구의 기기나 브라우저에도 쿠키나 비슷한 기술을 두거나 읽거나 인식하지 않습니다. 도구는 제 컴퓨터에서만 돌고, 다른 사용자를 위한 웹 화면이 없습니다.</p>
+
+      <h2 id="deletion">8. 선택권과 삭제 요청 방법</h2>
+      <ul>
+        <li><strong>창작자:</strong> 도구에 저장된 자기 채널이나 영상 데이터의 삭제를 원하면 채널이나 영상 링크와 함께 <a href="mailto:soavril96@gmail.com">soavril96@gmail.com</a>로 메일을 보내 주세요. 가능한 한 빨리, 늦어도 7일 안에 지우고 메일로 알려 드립니다. 원하면 앞으로도 그 채널을 수집하지 않습니다.</li>
+        <li>Shortscat Planner가 저장한 데이터를 지워도 YouTube에 저장된 데이터에는 <strong>아무 영향이 없습니다</strong>. YouTube의 데이터를 지우려면 YouTube 자체나 삭제를 지원하는 인증된 앱을 쓰세요.</li>
+        <li>도구는 구글 로그인을 쓰지 않으므로 여러분의 Google 계정에 대한 접근권이 없습니다. 어떤 앱의 Google 계정 접근도 Google 보안 설정 페이지에서 언제든 확인하고 취소할 수 있습니다: <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a>.</li>
+      </ul>
+
+      <h2 id="security">9. 보안</h2>
+      <p>데이터와 API 키는 제 컴퓨터에만 있습니다. 키는 공유하거나 공개하지 않습니다. 카드는 제 비공개 채널에서만 볼 수 있습니다.</p>
+
+      <h2 id="children">10. 아동</h2>
+      <p>도구는 아동을 대상으로 하지 않으며, 아동의 정보를 알면서 수집하지 않습니다.</p>
+
+      <h2 id="contact">11. 문의</h2>
+      <p>개인정보 처리에 관한 질문이나 불만: <a href="mailto:soavril96@gmail.com">soavril96@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p><a href="index.html">홈</a> · <a href="terms.html">이용약관</a> · <a href="../privacy.html" lang="en">English</a></p>
+      <p>Shortscat Planner는 YouTube나 Google과 제휴, 후원, 보증 관계가 없습니다.</p>
+    </div>
+  </footer>
+</body>
+</html>
