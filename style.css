@@ -20,7 +20,7 @@ body {
   background: #fff;
 }
 
-a { color: var(--accent); text-underline-offset: 2px; }
+a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
 
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
 
