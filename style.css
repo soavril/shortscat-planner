@@ -90,7 +90,7 @@ li { margin: 4px 0; }
   padding-top: 20px;
 }
 
-.source img { width: 210px; height: auto; display: block; }
+.source img { width: 280px; height: auto; display: block; }
 .source p { margin: 0; color: var(--muted); font-size: 15px; flex: 1 1 260px; }
 
 table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
