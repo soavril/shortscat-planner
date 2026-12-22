@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shortscat Planner (한국어)</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Shortscat Planner</a>
+      <nav class="site" aria-label="사이트">
+        <a href="index.html" aria-current="page">홈</a>
+        <a href="privacy.html">개인정보처리방침</a>
+        <a href="terms.html">이용약관</a>
+        <a href="../index.html" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Shortscat Planner</h1>
+      <p class="lead">한 명의 독립 창작자가 자기 짧은 영상에서 무엇을 바꿀지 정하도록 돕는 비공개 기획 도구입니다.</p>
+      <p class="meta">영어판이 기준이며, 이 페이지는 번역본입니다.</p>
+
+      <div class="note">
+        <strong>운영자 혼자 쓰는 비공개 도구입니다.</strong> 공개 서비스가 아니며 가입, 계정, 광고, 요금이 없습니다. 사용자는 이 도구를 운영하는 창작자 한 명뿐입니다.
+      </div>
+
+      <div class="note"><strong>현재 상태(2026년 12월):</strong> Shortscat Planner는 개발 중이며 아직 YouTube 데이터를 수집하지 않습니다. 아래는 설계된 동작입니다. 무엇이 바뀌면 이 페이지와 개인정보처리방침을 먼저 고칩니다.</div>
+
+      <h2>하는 일(설계)</h2>
+      <ol>
+        <li>하루 한 번 YouTube Data API를 API 키로 호출합니다(구글 로그인 없음). 한국/한국어, 미국/영어 두 갈래에서 최근 공개된 Shorts를 찾고, 공개 통계(조회수, 좋아요 수, 댓글 수)를 읽습니다.</li>
+        <li>찾은 채널의 공개 업로드를 따라가서, 늦게 뜨는 영상도 놓치지 않습니다.</li>
+        <li>운영자에게 하루 한두 장의 카드를 비공개 채널로 보여 줍니다. 카드에는 영상 제목, YouTube 시청 링크, 관측 시각을 붙인 공개 조회수, "Source: YouTube" 표시, 운영자 본인의 기획 메모가 있습니다.</li>
+        <li>운영자는 카드를 보고 자기 대본, 도입부, 썸네일에서 무엇을 바꿀지 정합니다.</li>
+      </ol>
+
+      <h2>하지 않는 일</h2>
+      <ul>
+        <li>YouTube 영상, 소리, 썸네일을 내려받거나 저장하거나 삽입하거나 다시 올리지 않습니다.</li>
+        <li>YouTube 데이터를 팔거나 사용권을 주거나 재배포하지 않고, 광고를 보여 주지 않습니다.</li>
+        <li>구글 로그인(OAuth)을 쓰지 않으므로 어떤 YouTube 사용자의 비공개 데이터에도 접근하지 않습니다.</li>
+        <li>YouTube 플랫폼 전체에 대한 통계를 만들지 않고, 창작자나 시청자의 민감한 속성을 추정하지 않습니다.</li>
+        <li>전송이 따로 허가되기 전에는 YouTube 데이터를 외부 AI 모델에 보내지 않습니다. 지금은 보내지 않습니다. <a href="privacy.html#sharing">개인정보처리방침</a>을 보세요.</li>
+      </ul>
+
+      <h2>YouTube 데이터 처리</h2>
+      <p>YouTube 데이터는 최대 30일까지 두고 그 안에 새로 받거나 지웁니다. 공개 통계를 더 오래(최대 36개월) 두는 것은 YouTube가 승인한 경우에만 하며, 제목, 설명, 채널 이름은 승인 후에도 30일 규칙을 따릅니다. 도구가 직접 만든 표시는 자체 표시로 구분하고, YouTube 데이터로 보이게 하지 않습니다.</p>
+
+      <div class="policy-links">
+        <a class="button" href="privacy.html">개인정보처리방침 보기</a>
+        <a class="button" href="terms.html">이용약관 보기</a>
+      </div>
+      <p class="meta">창작자는 자기 채널이나 영상 데이터의 삭제를 요청할 수 있습니다: <a href="privacy.html#deletion">삭제 요청 방법</a>.</p>
+
+      <section class="source" aria-label="데이터 출처">
+        <a href="https://www.youtube.com" rel="noopener"><img src="../assets/developed-with-youtube.png" alt="Developed with YouTube" width="700" height="250"></a>
+        <p>이 도구는 YouTube API 서비스를 사용합니다. 도구에 보이는 영상 정보의 출처는 YouTube입니다. 도구를 사용하면 <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube 서비스 약관</a>에 동의하는 것입니다. <a href="http://www.google.com/policies/privacy" rel="noopener">Google 개인정보처리방침</a>도 함께 보세요.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · <a href="../index.html" lang="en">English</a></p>
+      <p>문의: <a href="mailto:soavril96@gmail.com">soavril96@gmail.com</a></p>
+      <p>Shortscat Planner는 독립 도구이며 YouTube나 Google과 제휴, 후원, 보증 관계가 없습니다. YouTube는 Google LLC의 상표입니다.</p>
+    </div>
+  </footer>
+</body>
+</html>
