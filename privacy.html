@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Shortscat Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">Shortscat Planner</a>
+      <nav class="site" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="ko/privacy.html" lang="ko">한국어</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 22, 2026 · Last updated: December 22, 2026</p>
+
+      <p>This policy explains what information Shortscat Planner (the "tool") accesses, collects, stores, uses and shares, and how to ask for it to be deleted. The tool is operated by an individual creator in the Republic of Korea ("I", "me"). I am also the tool's only user, and I accepted this policy before using the tool. If this policy changes in a way that covers new data or new purposes, I will update it here and accept the new version before the tool uses data that way.</p>
+
+      <div class="note"><strong>Status:</strong> the tool is in development and has not collected any YouTube data yet. This policy describes how it will handle data and applies from its first run.</div>
+
+      <h2 id="youtube">1. YouTube API Services</h2>
+      <p>Shortscat Planner uses <strong>YouTube API Services</strong> (the YouTube Data API v3). By using the tool, users agree to be bound by the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="http://www.google.com/policies/privacy" rel="noopener">Google Privacy Policy</a> (http://www.google.com/policies/privacy).</p>
+
+      <h2 id="collected">2. Information the tool accesses and stores</h2>
+      <h3>2.1 Public YouTube data (API Data)</h3>
+      <p>The tool calls the YouTube Data API with an API key only. It does not use Google sign-in (OAuth), so it cannot access anyone's private YouTube data. It uses these methods: <code>search.list</code>, <code>videos.list</code>, <code>channels.list</code> and <code>playlistItems.list</code>. From public videos and channels it stores:</p>
+      <ul>
+        <li>video ID, channel ID and publish time;</li>
+        <li>video title, video description and channel name;</li>
+        <li>public statistics: view count, like count and comment count;</li>
+        <li>the list of a channel's public uploads (video IDs);</li>
+        <li>the time each value was observed and which request returned it.</li>
+      </ul>
+      <p>The tool does <strong>not</strong> collect comment text, subscriber lists, viewer information, audiovisual content (video or audio) or thumbnail images.</p>
+
+      <h3>2.2 Information about people</h3>
+      <p>Channel names and video titles can identify the creators who published them. The tool processes them only to show the operator which public video a card refers to. It does not build profiles of creators or viewers. It does not infer age, race, religion, political views, sexual orientation, health or any other sensitive attribute.</p>
+
+      <h3>2.3 My own planning notes</h3>
+      <p>The tool stores my own planning decisions (for example, "change the opening shot") and which card they came from. These are my own notes, not YouTube data.</p>
+
+      <h3>2.4 Visitors to this website</h3>
+      <p>This website is a set of static pages. It sets no cookies, uses no analytics or tracking, has no forms and runs no ads. The hosting provider (GitHub Pages) may record technical request data such as IP addresses in its server logs, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>.</p>
+
+      <h2 id="use">3. How the information is used</h2>
+      <ul>
+        <li>To choose one or two recently published public Shorts a day, using thresholds on the public view count (200,000, 500,000 and 1,000,000 views).</li>
+        <li>To show those videos to me as cards with the title, a link to the video on YouTube, the view count with its observation time, and a "Source: YouTube" label.</li>
+        <li>To help me decide what to change in my own videos.</li>
+      </ul>
+      <p>The information is not used for advertising, for profiling people, or to compute platform-wide statistics about YouTube's usage or business.</p>
+
+      <h2 id="derived">4. Labels created by the tool (derived metrics)</h2>
+      <p>The tool never replaces or renames YouTube's own data or categories. Today it creates no stored scores or tags from YouTube data. If YouTube approves my application under its <a href="https://developers.google.com/youtube/terms/derived-metrics-policy" rel="noopener">additional policies for derived metrics and data storage</a>, the tool may create its own labels, such as view-count bands and band changes, and descriptive content tags. Every such label is shown as <strong>"Shortscat label - not from YouTube"</strong>.</p>
+
+      <h2 id="storage">5. Where data is stored and for how long</h2>
+      <p>All data is stored in a local database on my own computer. The tool does not upload it to any cloud storage. The table below is the retention schedule.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Data</th><th>Retention today</th><th>Only if YouTube approves the derived-metrics policy</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Titles, descriptions, channel names</td><td>Refreshed or deleted within 30 days</td><td>Unchanged: refreshed or deleted within 30 days</td></tr>
+            <tr><td>Public statistics (views, likes, comment counts)</td><td>Refreshed or deleted within 30 days</td><td>Up to 36 calendar months</td></tr>
+            <tr><td>Labels created by the tool from YouTube data</td><td>Not created</td><td>Up to 36 calendar months</td></tr>
+            <tr><td>Video and channel IDs</td><td>Re-checked or deleted within 30 days</td><td>Kept only while the statistics above are kept, and re-checked at least every 30 days</td></tr>
+            <tr><td>YouTube fields shown on cards in my private channel</td><td>Removed from the card after 30 days unless refreshed</td><td>Unchanged</td></tr>
+            <tr><td>My own planning notes</td><td>Until I delete them</td><td>Unchanged</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If a video or channel is deleted or made private, all stored data about it is deleted. Data about a creator is also deleted within 7 days of a deletion request (section 8).</p>
+
+      <h2 id="sharing">6. Sharing and external processing</h2>
+      <p>I do not sell, rent, license or otherwise make YouTube data available to anyone. The tool does not let third parties serve content or ads. The only outside services involved are:</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Service</th><th>Why</th><th>YouTube data it receives</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Discord (private channel visible only to me)</td><td>Delivering the daily cards to me</td><td>The card fields listed in section 3 only. They are removed after 30 days unless refreshed.</td></tr>
+            <tr><td>TypeSafe (Jev text model)</td><td>Classifying the kind of promise a text makes</td><td><strong>None today.</strong> See below.</td></tr>
+            <tr><td>Anthropic (Claude API)</td><td>A second opinion when the first answer is uncertain</td><td><strong>None today.</strong> See below.</td></tr>
+            <tr><td>Google (Gemini API)</td><td>Checking whether a new version of the tool works better, without seeing view counts</td><td><strong>None.</strong></td></tr>
+            <tr><td>GitHub Pages</td><td>Hosting this website</td><td>None</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>External AI processing.</strong> No YouTube API Data is sent to any third-party model unless a specific transfer is permitted; until then none is sent. Today these models receive only text I wrote myself, such as my own scripts. A transfer of YouTube data would start only if YouTube permits it through its review. It would then go only to TypeSafe and, when needed, Anthropic, acting on my behalf. Each request would contain a short excerpt of a public title or description, without URLs, video or channel IDs, channel names or statistics. The output would be stored as my own label (section 4). If this changes, this policy will be updated first.</p>
+      <p>I may disclose information if the law requires it.</p>
+
+      <h2 id="cookies">7. Cookies and device storage</h2>
+      <p>Neither this website nor the tool places, reads or recognizes cookies or similar technologies on anyone's device or browser. The tool runs only on my own computer and has no web interface for other users.</p>
+
+      <h2 id="deletion">8. Your choices and how to request deletion</h2>
+      <ul>
+        <li><strong>Creators:</strong> to have data about your channel or videos deleted from the tool, email <a href="mailto:soavril96@gmail.com">soavril96@gmail.com</a> with the channel or video link. I will delete it as soon as possible and within 7 days, confirm by email, and exclude the channel from future collection if you ask.</li>
+        <li>Deleting data stored by Shortscat Planner does <strong>not</strong> affect any data stored by YouTube. To delete data on YouTube, use YouTube itself or an authorized application that supports deletion.</li>
+        <li>The tool does not use Google sign-in, so it holds no access to your Google account. You can review and revoke any application's access to your Google account at any time on the Google security settings page: <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a>.</li>
+      </ul>
+
+      <h2 id="security">9. Security</h2>
+      <p>The data and the API key stay on my own computer. The key is not shared or published. Access to the cards is limited to my private channel.</p>
+
+      <h2 id="children">10. Children</h2>
+      <p>The tool is not directed to children and does not knowingly collect information from children.</p>
+
+      <h2 id="contact">11. Contact</h2>
+      <p>Questions or complaints about these privacy practices: <a href="mailto:soavril96@gmail.com">soavril96@gmail.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p><a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a> · <a href="ko/privacy.html" lang="ko">한국어</a></p>
+      <p>Shortscat Planner is not affiliated with, sponsored by or endorsed by YouTube or Google.</p>
+    </div>
+  </footer>
+</body>
+</html>
