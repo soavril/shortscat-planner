@@ -29,7 +29,7 @@
         <strong>Private, single-user tool.</strong> Shortscat Planner is not a public service. It has no sign-up, no accounts, no ads and no fees. Its only user is the creator who operates it.
       </div>
 
-      <div class="note"><strong>Status (December 2026):</strong> Shortscat Planner is in development and does not collect any YouTube data yet. The sections below describe how it is designed to work. This page and the Privacy Policy will be updated before anything changes.</div>
+      <div class="note"><strong>Status (December 2026):</strong> Shortscat Planner is in development. Its first version has run on its operator's computer since December 22, 2026. The sections below describe how it is designed to work. This page and the Privacy Policy will be updated before anything changes.</div>
 
       <h2>What it does (as designed)</h2>
       <ol>
@@ -37,6 +37,7 @@
         <li>It follows the public uploads of channels it has found, so videos that break out late are not missed.</li>
         <li>It shows its operator one or two cards a day in a private channel. Each card shows the video title, a link to watch the video on YouTube, its public view count with the time it was observed, a "Source: YouTube" label and the operator's own planning note.</li>
         <li>The operator uses the cards to decide what to change in their own scripts, hooks and thumbnails.</li>
+        <li>If YouTube permits it, the tool sends the public link of a video to Google's Gemini API and stores the written analysis that comes back. The video is not downloaded. The <a href="privacy.html#video-analysis">Privacy Policy</a> says whether this is switched on.</li>
       </ol>
 
       <h2>What it never does</h2>
@@ -45,11 +46,11 @@
         <li>It never sells, licenses or redistributes YouTube data, and it does not show ads.</li>
         <li>It never accesses private data of any YouTube user, because it does not use Google sign-in (OAuth).</li>
         <li>It never computes platform-wide statistics about YouTube, and it never infers sensitive attributes of creators or viewers.</li>
-        <li>It never sends YouTube data to an external AI model unless a specific transfer is permitted. Until then none is sent. See the <a href="privacy.html#sharing">Privacy Policy</a>.</li>
+        <li>It never sends YouTube data to an AI model except as described in section 6 of the <a href="privacy.html#sharing">Privacy Policy</a>.</li>
       </ul>
 
       <h2>How YouTube data is handled</h2>
-      <p>YouTube data is kept for at most 30 days and then refreshed or deleted. Longer storage of public statistics (up to 36 months) applies only if YouTube approves it, and titles, descriptions and channel names stay on the 30-day rule. Any label the tool creates itself is marked as its own and is never presented as YouTube data. Full details are in the Privacy Policy.</p>
+      <p>YouTube data is kept for at most 30 days and then refreshed or deleted. Longer storage of public statistics and analysis records (up to 36 months) applies only if YouTube approves it, and titles, descriptions and channel names stay on the 30-day rule. Any label the tool creates itself is marked as its own and is never presented as YouTube data. Full details are in the Privacy Policy.</p>
 
       <div class="policy-links">
         <a class="button" href="privacy.html">Read the Privacy Policy</a>
